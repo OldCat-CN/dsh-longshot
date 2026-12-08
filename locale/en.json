@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation long screenshot",
+    "description": "Adds a “Long screenshot” button under the composer. Click it to enter selection mode, click any conversation rows (user messages, assistant replies, tool calls, process rows) to number them, then press “Generate image” to render the selection into a single tall PNG. The preview offers “Copy to clipboard”, “Save as…” (the system save dialog in the Desktop app; a browser download in the Web GUI), and “Save to working directory” (written to .dsh-screenshots/ under the conversation’s working directory). Settings → Plugins → Long screenshot chooses the screenshot palette (follow the DSH theme, light, dark); plugin UI text follows the current DSH language. Only the rows you pick are captured; folded process content and the turn action row are not included, and images inside rows are embedded when they can be read. The preview dialog is page-local: it closes on Escape or a backdrop click, and nothing leaves this machine except through the actions you choose."
+  }
+}
