@@ -263,6 +263,25 @@ window.__ModuleLoader__.load({
   opacity: 0.4;
 }
 
+/* The composer dock seats this entry beside the built-in statistic pills, so
+   the idle button reads like one: tertiary label, 12px type, a 14px icon and
+   a 1×8 pill that only tints on hover. */
+.dsh-longshot-bar > .dsh-longshot-button {
+  height: auto;
+  gap: 6px;
+  padding: 1px 8px;
+  background: transparent;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: calc(var(--dsh-content-font-size-secondary, 13px) - 1px);
+  line-height: calc(20px + var(--dsh-content-font-delta-secondary, 0px));
+  font-variant-numeric: tabular-nums;
+}
+.dsh-longshot-bar > .dsh-longshot-button:hover:not(:disabled),
+.dsh-longshot-bar > .dsh-longshot-button:active:not(:disabled) {
+  background: var(--dsw-alias-interactive-bg-hover, color-mix(in oklab, currentColor 10%, transparent));
+  color: var(--dsw-alias-label-secondary);
+}
+
 [${MODE_ATTR}="on"] [data-chat-flow-key] {
   position: relative;
   padding: 6px 10px;
@@ -1882,7 +1901,7 @@ window.__ModuleLoader__.load({
               error === null ? null : h('span', { className: 'dsh-longshot-overlay-error', role: 'status' }, error),
             )
             : h('button', { type: 'button', className: 'dsh-longshot-button', onClick: enter, title: strings.button },
-              h(CameraIcon, { size: 15 }),
+              h(CameraIcon, { size: 14 }),
               h('span', null, strings.button),
             ),
           shot === null ? null : h(PreviewDialog, {
